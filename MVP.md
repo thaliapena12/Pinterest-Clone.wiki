@@ -1,4 +1,4 @@
-### (NAME) is a Pinterest clone, a social media application that allows users to share and explore different inspirational images. Users are able to create many boards and pin images they like.
+### (NAME) is a clone of a Pinterest, a social media application that allows users to share and explore different inspirational images. Users are able to create many boards and pin images they like.
  
 ## 1. Hosting on Heroku
 
