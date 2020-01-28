@@ -56,6 +56,7 @@
 ## UserFollows
 
 |column name    |data type      | details |
+| ------------- |:-------------:| -----:|
 | id            |int            |not null, primary key
 |follower_id      | integer      |   not null, indexed|
 |user_followed_id |integer    |   not null, indexed|
