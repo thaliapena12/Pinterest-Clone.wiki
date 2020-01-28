@@ -63,8 +63,9 @@
 |created_at     |datetime    |   not null|
 |updated_at     |datetime    |   not null|
 
-*index on follower_id, unique: true
-*index on user_followed_id, unique: tru
+* index on follower_id, unique: true
+
+* index on user_followed_id, unique: true
 
 
 
